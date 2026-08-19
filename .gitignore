@@ -1,0 +1,7 @@
+.venv/
+.venv-2/
+__pycache__/
+*.pyc
+.vscode/
+.ipynb_checkpoints/
+ai/data/processed/
